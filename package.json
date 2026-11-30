@@ -3495,7 +3495,7 @@
     }
   },
   "engines": {
-    "vscode": "^1.145.0"
+    "vscode": "^1.147.0"
   },
   "scripts": {
     "vscode:prepublish": "npm run cp-resources && npm run compile && webpack --mode production",
@@ -3521,8 +3521,8 @@
     "@types/glob": "^9.0.0",
     "@types/glob-to-regexp": "^0.4.4",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.10",
-    "@types/vscode": "^1.145.0",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.146.0",
     "@types/webpack-env": "^1.18.8",
     "@vscode/test-electron": "^3.1.0",
     "@vscode/test-web": "^0.0.81",
@@ -3531,10 +3531,10 @@
     "depcheck": "^1.4.7",
     "esbuild": "^0.28.2",
     "esbuild-loader": "^4.5.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "glob-to-regexp": "^0.4.1",
     "merge": "2.1.1",
-    "mermaid": "^12.3.0",
+    "mermaid": "^12.4.0",
     "mocha": "^12.0.3",
     "nth-check": ">=3.0.1",
     "process": "^0.11.10",
@@ -3553,7 +3553,7 @@
     "glob-to-regexp": "^0.4.1",
     "has-property-descriptors": "^1.0.2",
     "is-callable": "^1.2.7",
-    "js-base64": "^3.9.7",
+    "js-base64": "^3.9.8",
     "memfs": "^4.80.1",
     "npm-check-updates": "^23.1.1",
     "os-browserify": "^0.3.0",
