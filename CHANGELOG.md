@@ -1,6 +1,8 @@
 # CHANGELOG
 
 
+## 26.11.29 
+
 ## 26.11.25 
 * 57a4be53 Add support for BITLANG-ACUCOBOL language
 
